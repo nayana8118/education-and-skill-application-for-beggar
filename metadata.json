@@ -1,0 +1,6 @@
+{
+  "name": "SAKSHAM AI",
+  "description": "AI-powered education, skill development, and adult employment support platform in Gujarati, Hindi, and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
